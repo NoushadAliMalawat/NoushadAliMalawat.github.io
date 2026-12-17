@@ -102,8 +102,9 @@ a {
 }
 
 .about-section h3 {
-    text-align: left;
-    margin-bottom: 20px;
+    text-align: center !important;
+    width: 100%;
+    margin: 0 auto 20px auto;
 }
 
 .about-content {

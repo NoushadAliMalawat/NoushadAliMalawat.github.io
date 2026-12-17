@@ -97,24 +97,28 @@ a {
   margin-bottom: 1rem;
 }
 
-/* About Section */
-.about-section {
-    text-align: left;
+/* Force About Me section to use left alignment */
+section.about-section {
+    display: block !important;
+    text-align: left !important;
 }
 
-.about-section h3 {
-    text-align: left;
-    margin-bottom: 20px;
+section.about-section h3 {
+    text-align: left !important;
+    margin-left: 0 !important;
 }
 
-.about-content {
-    max-width: 850px;
-    margin: 0 auto;
-    text-align: justify;
+section.about-section .about-content {
+    display: block !important;
+    width: 100% !important;
+    max-width: 850px !important;
+    margin: 0 auto !important;
+    text-align: justify !important;
 }
 
-.about-content p {
-    text-align: justify;
+section.about-section .about-content p {
+    text-align: justify !important;
+    text-align-last: left;
     line-height: 1.6;
     margin-bottom: 16px;
 }
